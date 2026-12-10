@@ -1,7 +1,7 @@
 ---
 title: "Publications"
 url: "/Publications/"
-date: 2026-12-02
+date: 2026-12-10
 showToc: false 
 draft: false
 layout: "single"
@@ -28,4 +28,4 @@ layout: "single"
 - "Segmenting Solar Radio Bursts Observed by LOFAR in Ireland, the Netherlands and Latvia" presented at the LOFAR Annual Meeting
     8-12 June 2026 Trinity College, Dublin
 
-*Last updated: 2026-12-02 03:55:54 UTC*
+*Last updated: 2026-12-10 12:40:14 UTC*
