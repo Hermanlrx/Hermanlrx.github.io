@@ -64,6 +64,7 @@ buildExpired = false
       url = "/tags"
     [[params.profileMode.buttons]]
       name = "About"
+      url = "/about"
 
   # Home info mode (alternative to profile mode)
   # [params.homeInfoParams]
@@ -76,7 +77,7 @@ buildExpired = false
     url = "https://github.com/Hermanlrx"
   [[params.socialIcons]]
     name = "linkedin"
-    url = "https://www.linkedin.com/in/hlerouxsol/"  # Change or remove
+    url = "https://www.linkedin.com/in/hermanlrx/"  # Change or remove
   [[params.socialIcons]]
     name = "rss"
     url = "/index.xml"
